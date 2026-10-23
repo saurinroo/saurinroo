@@ -9,4 +9,6 @@ c+h is welcomed and encouraged even if im accompanying another person
 
 dni boundary breakers, proshippers, just problematic people in general
 
+pls don’t use the love expression when interacting/sitting with me regardless of who i’m cosplaying
+
 
