@@ -1,5 +1,6 @@
-![image alt](https://github.com/saurinroo/saurinroo/blob/1e30cd97ad45329a9c03af0ce256c7e0b78f2b0c/IMG_1344.jpeg)
-ɪ ᴅᴇᴘᴇɴᴅ ᴏɴ ʏᴏᴜ .                                                                 ᴀʀᴛ ʙʏ ᴋᴀᴡɢᴇᴛsᴜ ᴏɴ x   
+![image alt]
+https://github.com/saurinroo/saurinroo/blob/0db66a7f7733d2de80ccebeae0744dd06d5a94bf/IMG_1881.jpeg
+                                                             ᴀʀᴛ ʙʏ ᴋᴀᴡɢᴇᴛsᴜ ᴏɴ x   
 
 i’m commonly seen at mcyt area!
 usually seen using PZ or dol9hin. my gh is only on specific ponies!
